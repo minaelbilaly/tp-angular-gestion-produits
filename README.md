@@ -85,7 +85,7 @@ Le frontend (port 4200) et l'API (port 8083) n'ont pas la même origine. Le serv
 res.setHeader('Access-Control-Allow-Origin', '*');
 ```
 
-## 📸 Résultats et exercices
+##  Résultats et exercices
 ### Page d'accueil
 La barre de navigation permet de passer de Home à Products.
 
