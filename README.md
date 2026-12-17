@@ -1,9 +1,9 @@
-# 🛒 TP Angular 19 — Application de Gestion de Produits
+#  TP Angular 19 — Application de Gestion de Produits
 
-## 📌 Description du projet
+## Description du projet
 Ce TP réalise une application de gestion de produits avec Angular 19 en mode Standalone (sans NgModule), reliée à un backend REST.
 
-## 🧰 Technologies utilisées
+##  Technologies utilisées
 - Angular 19 (composants standalone, routage)
 - Syntaxe de contrôle `@if` / `@for` / `@else`
 - Bootstrap 5 et Bootstrap Icons
@@ -22,7 +22,7 @@ tp-angular/
 └── backend-node/     # API REST (port 8083)
 ```
 
-## 🚀 Lancer le projet
+##  Lancer le projet
 Dans un premier terminal :
 ```bash
 cd backend-node
@@ -36,7 +36,7 @@ npm start
 ```
 L'application s'ouvre sur `http://localhost:4200` et l'API répond sur `http://localhost:8083/products`.
 
-## 🛠️ Étapes du TP
+##  Étapes du TP
 ### 1️⃣ Création du projet standalone
 ```bash
 ng new inset-app --standalone --routing --style=css
@@ -121,8 +121,8 @@ L'adresse `http://localhost:8083/products` renvoie du JSON, y compris le produit
 
 ![JSON renvoyé par l'API](captures/07-api.png)
 
-## ✅ Conclusion
+##  Conclusion
 Ce TP couvre les composants standalone, le routage, la syntaxe `@if` / `@for`, les services avec HttpClient et RxJS, les formulaires et la communication avec une API REST.
 
-## 📌 Auteur
+##  Auteur
 *Mina ELBILALY*
